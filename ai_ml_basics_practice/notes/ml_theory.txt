@@ -1,0 +1,14 @@
+Training Data:
+Data used to train the machine learning model.
+
+Testing Data:
+Data used to evaluate the trained model.
+
+Raw Data:
+Unprocessed data collected from real-world sources.
+
+Overfitting:
+When a model memorizes data instead of learning.
+
+Underfitting:
+When a model cannot capture patterns.
